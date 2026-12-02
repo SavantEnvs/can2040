@@ -1,0 +1,9 @@
+project: savantenvs/can2040
+target: can2040-rx
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/can2040-rx/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/bin/fuzz_can2040
+    libfuzzer: true
+    timeout: 5
